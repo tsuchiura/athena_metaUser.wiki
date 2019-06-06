@@ -1,5 +1,9 @@
 メタゲノム解析用
 
+10X->barcorded reads
+
+https://github.com/abishara/athena_meta/issues/2
+
 
 conda activate 
 
