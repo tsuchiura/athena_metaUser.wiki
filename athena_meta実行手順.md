@@ -1,3 +1,6 @@
+メタゲノム解析用
+
+
 conda activate 
 
 # input seed contigs の作成
