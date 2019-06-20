@@ -20,6 +20,10 @@ conda activate
 metaspades.py --12 /path/to/reads  -o /path/to/metaspades/out
 ```
 
+### metaspades
+
+
+
 ## 暫定のcontigのbwa index を作成
 ```{bash}
 bwa index /path/to/metaspades/out/contigs.fasta
